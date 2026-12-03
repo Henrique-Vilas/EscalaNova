@@ -1,5 +1,7 @@
 # Gerador de Escala (EscalaNova)
 
+🔗 **Ver online:** [escalanova.vercel.app](https://escalanova.vercel.app)
+
 Ferramenta que monta a **escala de trabalho do mês** em poucos cliques e já entrega pronta para compartilhar. Tudo roda no navegador, num único arquivo HTML, sem instalar nada.
 
 ## Funcionalidades
